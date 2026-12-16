@@ -7,6 +7,8 @@ public class FlamePostFX : MonoBehaviour
     public Volume volume;
     public FlameSystem flame;
     Vignette vignette;
+    public float vignetteMax = 0.6f;
+    public float vignetteMin = 0.35f;
 
     void Start()
     {
@@ -18,6 +20,6 @@ public class FlamePostFX : MonoBehaviour
     void Update()
     {
         if (vignette == null || flame == null) return;
-        vignette.intensity.value = Mathf.Lerp(0.6f, 0.35f, flame.Energy / 100f);  // closes in as the flame dies
+        vignette.intensity.value = Mathf.Lerp(vignetteMax, vignetteMin, flame.Energy / 100f);
     }
 }
