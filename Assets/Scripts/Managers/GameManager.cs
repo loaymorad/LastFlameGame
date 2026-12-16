@@ -65,8 +65,8 @@ public class GameManager : MonoBehaviour
     {
         State = newState;
 
-        bool shouldRun = (newState == GameState.Playing || newState == GameState.Menu);
-        Time.timeScale = shouldRun ? 1f : 0f;
+        // Only Pause and Game Over freeze time. Win keeps running so the beacon fire still moves.
+        Time.timeScale = (newState == GameState.Paused || newState == GameState.GameOver) ? 0f : 1f;
 
         OnStateChanged?.Invoke(newState);
     }
