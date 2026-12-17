@@ -18,3 +18,10 @@ Name: Dark Drone Ambient
 Author: freesound_community
 Link:https://pixabay.com/sound-effects/horror-dark-drone-ambient-66071/
 License:Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+
+File: heart_beat.mp3
+Name: Heartbeat Sound
+Author: DRAGON-STUDIO
+Link:https://pixabay.com/sound-effects/film-special-effects-heartbeat-sound-372448/
+License:Pixabay Content License (https://pixabay.com/service/license-summary/)
