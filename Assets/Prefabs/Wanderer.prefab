@@ -259,7 +259,7 @@ MonoBehaviour:
   config: {fileID: 11400000, guid: 77ee13821959820309cba155bb48e6cf, type: 2}
   obstacleMask:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 1280
   eyeHeight: 1.4
   crouchMultiplier: 0.7
   health: 100
