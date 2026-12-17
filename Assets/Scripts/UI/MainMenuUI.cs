@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class MainMenuUI : MonoBehaviour
 {
-    public GameObject mainPanel;       // title + the three buttons
+    public GameObject mainPanel;       // title + the buttons
     public GameObject controlsPanel;   // the list of controls
+    public GameObject settingsPanel;   // the volume sliders
 
-    // Which scene Play should open. We'll change this to "LevelSelect" in Stage 2.
-    public string firstScene = "SampleScene";
+    public string firstScene = "LevelSelect";
 
     public void OnPlay()
     {
@@ -19,9 +19,17 @@ public class MainMenuUI : MonoBehaviour
         controlsPanel.SetActive(true);
     }
 
+    public void OnSettings()
+    {
+        mainPanel.SetActive(false);
+        settingsPanel.SetActive(true);
+    }
+
+    // Back works for both sub-screens: hide them and show the main menu.
     public void OnBack()
     {
         controlsPanel.SetActive(false);
+        settingsPanel.SetActive(false);
         mainPanel.SetActive(true);
     }
 
@@ -30,8 +38,6 @@ public class MainMenuUI : MonoBehaviour
         Application.Quit();
 
 #if UNITY_EDITOR
-        // Application.Quit does nothing inside the editor,
-        // so we stop Play mode by hand when testing.
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
     }

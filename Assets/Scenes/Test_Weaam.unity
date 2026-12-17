@@ -702,6 +702,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6319884276751025770, guid: 2926b493ce5528a40993d2ae97098259, type: 3}
+      propertyPath: m_text
+      value: '
+
+        WASD  move      Shift  sprint      Space / Ctrl  crouch
+
+
+        E 
+        interact      Mouse wheel  dim the flame      Esc  resume'
+      objectReference: {fileID: 0}
     - target: {fileID: 8862506240144291172, guid: 2926b493ce5528a40993d2ae97098259, type: 3}
       propertyPath: m_Name
       value: HUD
