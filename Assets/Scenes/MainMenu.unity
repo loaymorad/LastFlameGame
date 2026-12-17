@@ -757,7 +757,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuUI
   mainPanel: {fileID: 1564503377}
   controlsPanel: {fileID: 906448034}
-  firstScene: SampleScene
+  firstScene: LevelSelect
 --- !u!4 &411928829
 Transform:
   m_ObjectHideFlags: 0
