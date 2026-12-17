@@ -1,0 +1,20 @@
+File:pickup_chime.wav
+Name:Sparkle Burst
+Author:Qvantor
+Link:https://freesound.org/people/Qvantor/sounds/880771/
+License:Creative Commons 0 (CC0 1.0) 
+(https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+File: fire_crackle_loop.mp3
+Name: Fire Crackling
+Author:DRAGON-STUDIO
+Link:https://pixabay.com/sound-effects/nature-fire-crackling-356123/
+License:Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+
+File: ambient_drone.mp3
+Name: Dark Drone Ambient
+Author: freesound_community
+Link:https://pixabay.com/sound-effects/horror-dark-drone-ambient-66071/
+License:Pixabay Content License (https://pixabay.com/service/license-summary/)
