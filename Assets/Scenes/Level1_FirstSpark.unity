@@ -3663,6 +3663,7 @@ GameObject:
   - component: {fileID: 255815892}
   - component: {fileID: 255815891}
   - component: {fileID: 255815890}
+  - component: {fileID: 255815893}
   m_Layer: 0
   m_Name: GlobalPost
   m_TagString: Untagged
@@ -3684,6 +3685,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FlamePostFX
   volume: {fileID: 255815891}
   flame: {fileID: 1041609273}
+  beacon: {fileID: 0}
   vignetteMax: 0.6
   vignetteMin: 0.35
 --- !u!114 &255815891
@@ -3718,6 +3720,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &255815893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 255815889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 256a13d2ef6d4a04cad610a764d3a058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BeaconBloomPulse
+  volume: {fileID: 0}
+  beacon: {fileID: 0}
+  peakIntensity: 4
+  rampTime: 1.5
 --- !u!1001 &258969092
 PrefabInstance:
   m_ObjectHideFlags: 0
