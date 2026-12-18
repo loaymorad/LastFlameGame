@@ -637,6 +637,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wanderer_2
       objectReference: {fileID: 0}
+    - target: {fileID: 3231594291257372829, guid: 78a4cb6691b713431be45ed68f141df0, type: 3}
+      propertyPath: config
+      value: 
+      objectReference: {fileID: 11400000, guid: 326b7abfacc9f509fab2fb4c8f6c9a54, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11842,6 +11846,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wanderer_1
       objectReference: {fileID: 0}
+    - target: {fileID: 3231594291257372829, guid: 78a4cb6691b713431be45ed68f141df0, type: 3}
+      propertyPath: config
+      value: 
+      objectReference: {fileID: 11400000, guid: 326b7abfacc9f509fab2fb4c8f6c9a54, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
