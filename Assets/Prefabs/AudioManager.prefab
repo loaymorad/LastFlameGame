@@ -44,5 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9393bfbef456fe79697b2ab7ffe59d3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  pickup: {fileID: 8300000, guid: a139454cb4a5ccc45b9773fb72775cee, type: 3}
   drone: {fileID: 8300000, guid: 3cbd13668ebbf1f47a0ec4b9f5461421, type: 3}
+  ambientGroup: {fileID: 748420627459047816, guid: 948c94db78345e944b8c2fc0a4ae27af, type: 2}
+  sfxGroup: {fileID: -1740979899203335379, guid: 948c94db78345e944b8c2fc0a4ae27af, type: 2}
