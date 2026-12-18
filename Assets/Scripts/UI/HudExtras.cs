@@ -9,12 +9,12 @@ public class HudExtras : MonoBehaviour
     public TMP_Text promptText;    // "E   Take the key"
 
     PlayerHealth health;
-    // TODO: uncomment when Menna pushes PlayerInventory
-    // PlayerInventory inventory;
+    PlayerInventory inventory;
 
     void Start()
     {
         health = FindFirstObjectByType<PlayerHealth>();
+        inventory = FindFirstObjectByType<PlayerInventory>();
 
         if (health != null)
         {
@@ -22,13 +22,11 @@ public class HudExtras : MonoBehaviour
             SetHealth(health.Health);
         }
 
-        // TODO: uncomment when Menna pushes PlayerInventory
-        // inventory = FindFirstObjectByType<PlayerInventory>();
-        // if (inventory != null)
-        // {
-        //     inventory.OnKeysChanged += SetKeys;
-        //     SetKeys(inventory.Keys);
-        // }
+        if (inventory != null)
+        {
+            inventory.OnKeysChanged += SetKeys;
+            SetKeys(inventory.Keys);
+        }
 
         PlayerInteractor.OnPromptChanged += SetPrompt;
         SetPrompt("");
@@ -39,9 +37,8 @@ public class HudExtras : MonoBehaviour
         if (health != null)
             health.OnHealthChanged -= SetHealth;
 
-        // TODO: uncomment when Menna pushes PlayerInventory
-        // if (inventory != null)
-        //     inventory.OnKeysChanged -= SetKeys;
+        if (inventory != null)
+            inventory.OnKeysChanged -= SetKeys;
 
         PlayerInteractor.OnPromptChanged -= SetPrompt;
     }

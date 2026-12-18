@@ -1036,7 +1036,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Less is more.
+  m_text: Less is more
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1558,7 +1558,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1084ba2d6cfe1e648b4d4070f7fb5075, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingsUI
-  mixer: {fileID: 0}
+  mixer: {fileID: 24100000, guid: 948c94db78345e944b8c2fc0a4ae27af, type: 2}
   master: {fileID: 1194822936}
   ambient: {fileID: 1742540312}
   sfx: {fileID: 637619621}
