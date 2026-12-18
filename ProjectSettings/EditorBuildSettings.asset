@@ -9,9 +9,6 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 7c561d5bb08927546862286bfafb25cf
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 9fc0d4010bbf28b4594072e72b8655ab
-  - enabled: 1
     path: Assets/Scenes/LevelSelect.unity
     guid: 0910d94783eee194dbed61b89e597109
   - enabled: 1
@@ -20,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level2_Ruins.unity
     guid: d0d681db23d2f3642865f41e4eb358fc
+  - enabled: 1
+    path: Assets/Scenes/Level3_Beacon.unity
+    guid: f86a563d6c2d92042a0cf5a79b07a485
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
   m_UseUCBPForAssetBundles: 0
