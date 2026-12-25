@@ -7,8 +7,11 @@ public class FlamePostFX : MonoBehaviour
     public Volume volume;
     public FlameSystem flame;
     public Beacon beacon;
-    public float vignetteMax = 0.6f;
-    public float vignetteMin = 0.35f;
+
+    [Header("Vignette")]
+    public float vignetteAtNoFlame = 0.45f;     // energy = 0 (edges closed in)
+    public float vignetteAtFullFlame = 0.25f;   // energy = 100 (open, brighter)
+    public float vignetteWhenBeaconLit = 0.2f;
 
     Vignette vignette;
 
@@ -23,12 +26,14 @@ public class FlamePostFX : MonoBehaviour
     void Update()
     {
         if (vignette == null) return;
+
         if (beacon != null && beacon.IsIgnited)
         {
-            vignette.intensity.value = 0.25f;
+            vignette.intensity.value = vignetteWhenBeaconLit;
             return;
         }
+
         if (flame == null) return;
-        vignette.intensity.value = Mathf.Lerp(vignetteMax, vignetteMin, flame.Energy / 100f);
+        vignette.intensity.value = Mathf.Lerp(vignetteAtNoFlame, vignetteAtFullFlame, flame.Energy / 100f);
     }
 }
